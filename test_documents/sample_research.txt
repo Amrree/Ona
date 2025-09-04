@@ -1,0 +1,48 @@
+Pernicious Anemia: A Comprehensive Review
+
+Abstract
+Pernicious anemia is an autoimmune condition that affects the body's ability to absorb vitamin B12. This review examines the current understanding of the pathophysiology, diagnosis, and treatment of pernicious anemia.
+
+Introduction
+Pernicious anemia was first described by Thomas Addison in 1855. It is characterized by the inability to absorb vitamin B12 due to a lack of intrinsic factor, which is produced by parietal cells in the stomach.
+
+Pathophysiology
+The condition results from autoimmune destruction of gastric parietal cells, leading to:
+- Reduced production of intrinsic factor
+- Impaired vitamin B12 absorption
+- Development of megaloblastic anemia
+- Potential neurological complications
+
+Clinical Presentation
+Patients with pernicious anemia may present with:
+- Fatigue and weakness
+- Pale skin and mucous membranes
+- Shortness of breath
+- Neurological symptoms including peripheral neuropathy
+- Cognitive impairment in severe cases
+
+Diagnosis
+Diagnostic criteria include:
+- Low serum vitamin B12 levels
+- Elevated methylmalonic acid and homocysteine
+- Positive intrinsic factor antibodies
+- Positive parietal cell antibodies
+- Schilling test (historically used)
+
+Treatment
+Standard treatment involves:
+- Intramuscular vitamin B12 injections
+- High-dose oral vitamin B12 supplements
+- Regular monitoring of B12 levels
+- Lifelong treatment is typically required
+
+Prognosis
+With appropriate treatment, the prognosis is excellent. However, neurological damage may be irreversible if treatment is delayed.
+
+Conclusion
+Early recognition and treatment of pernicious anemia is crucial for preventing irreversible complications. Regular monitoring and patient education are essential components of management.
+
+References
+1. Addison T. On the constitutional and local effects of disease of the supra-renal capsules. London: Samuel Highley; 1855.
+2. Castle WB. Observations on the etiologic relationship of achylia gastrica to pernicious anemia. Am J Med Sci. 1929;178:748-764.
+3. Chanarin I. The megaloblastic anaemias. 3rd ed. Oxford: Blackwell Scientific Publications; 1990.

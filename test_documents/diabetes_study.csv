@@ -1,0 +1,11 @@
+Patient_ID,Age,Gender,BMI,HbA1c,Fasting_Glucose,Treatment,Outcome
+P001,45,M,28.5,7.2,145,Metformin,Improved
+P002,52,F,31.2,8.1,165,Insulin,Stable
+P003,38,M,25.8,6.8,132,Diet,Improved
+P004,61,F,29.7,7.9,158,Metformin+Insulin,Improved
+P005,47,M,33.1,8.5,178,Insulin,Stable
+P006,55,F,27.3,7.1,140,Metformin,Improved
+P007,42,M,30.2,7.6,152,Diet+Exercise,Improved
+P008,58,F,26.9,6.9,135,Metformin,Stable
+P009,49,M,32.4,8.2,169,Insulin,Improved
+P010,53,F,28.8,7.4,148,Metformin,Stable
